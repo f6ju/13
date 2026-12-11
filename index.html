@@ -1,19 +1,126 @@
 <!DOCTYPE html>
-<html>
+<html lang="no">
 <head>
-<title>Halvor sin server</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halvårsprøve IT-Drift</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #00843D;
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+}
+
+.card {
+    background: #f5f5f5;
+    border-radius: 10px;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.card h2 {
+    color: #00843D;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #efefef;
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+}
+
+ul {
+    margin-left: 20px;
+}
+
+</style>
+
 </head>
 <body>
-<h1>Velkommen!</h1>
 
-<p>Navn: Halvor Nilsen Stensby</p>
+<header>
+    <h1>Halvårsprøve - Informasjonsteknologi Vg2</h1>
+    <p>IT-Drift: Nettverk for rådgivningstjenesten</p>
+</header>
 
-<p>IP-adresse: 192.168.x.x</p>
+<div class="container">
 
-<p>
-Jeg skal utvikle et nettverk for rådgivningstjenesten med
-Active Directory, Group Policy og brukeradministrasjon.
-</p>
+    <div class="card">
+        <h2>Om serveren</h2>
+
+        <p><strong>Navn:</strong> Halvor Nilsen Stensby</p>
+
+        <p><strong>Server IP:</strong> 172.16.2.130</p>
+
+        <p><strong>Webserver:</strong> Apache2 på Ubuntu Server</p>
+    </div>
+
+    <div class="card">
+        <h2>Prosjektbeskrivelse</h2>
+
+        <p>
+            Denne serveren er opprettet som en del av halvårsprøven i
+            Informasjonsteknologi Vg2. Målet er å bygge et sikkert nettverk
+            for skolens rådgivningstjeneste.
+        </p>
+
+        <p>Prosjektet skal inkludere:</p>
+
+        <ul>
+            <li>Windows Server</li>
+            <li>Active Directory</li>
+            <li>Organizational Units (OU)</li>
+            <li>Brukeradministrasjon</li>
+            <li>Group Policy</li>
+            <li>Delte mapper</li>
+            <li>PowerShell-automatisering</li>
+        </ul>
+
+    </div>
+
+    <div class="card">
+        <h2>Status</h2>
+
+        <p>✅ Ubuntu-server installert</p>
+        <p>✅ Apache2 installert</p>
+        <p>✅ Nettside publisert</p>
+        <p>⬜ Active Directory</p>
+        <p>⬜ Group Policy</p>
+        <p>⬜ PowerShell-script</p>
+
+    </div>
+
+</div>
+
+<footer>
+    Halvårsprøve 2026 | Halvor Nilsen Stensby
+</footer>
 
 </body>
 </html>
